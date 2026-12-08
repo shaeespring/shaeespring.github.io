@@ -1,3 +1,6 @@
+layout: page
+title: farsickness
+permalink: /farsickness
 <!DOCTYPE html>
 <html>
 <head>
