@@ -19,6 +19,7 @@
       position: absolute;
       left: 50%;
       transform: translateX(-50%);  /* shifts back by half its own width to truly center */
+      text-align: center;
       font-size: 1.2rem;
       opacity: 0;  /* hidden by default */
       transition: opacity 2.5s ease-in-out;  /* fade in smoothly */
